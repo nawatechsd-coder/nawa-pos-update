@@ -1,0 +1,8 @@
+version: 2.0.0
+files:
+  - url: Nawa-POS-2.0.0-Setup.exe
+    sha512: HslG96287qR6vDSsOZ5XSsSwS/GwEdeTlfEZmqdk3RTH7Ka0MrBZin1U2cFiJF82rI0nBhfn+PwVmSfjVrRaHA==
+    size: 91381274
+path: Nawa-POS-2.0.0-Setup.exe
+sha512: HslG96287qR6vDSsOZ5XSsSwS/GwEdeTlfEZmqdk3RTH7Ka0MrBZin1U2cFiJF82rI0nBhfn+PwVmSfjVrRaHA==
+releaseDate: '2026-06-23T06:59:15.812Z'
